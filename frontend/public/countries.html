@@ -255,6 +255,17 @@
         }
       }
     </style>
+    <!-- Google tag (GTM container incl. GA4) -->
+    <script>
+      (function (w, d, id) {
+        w.dataLayer = w.dataLayer || [];
+        w.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+        var s = d.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtm.js?id=' + id;
+        d.head.appendChild(s);
+      })(window, document, 'GTM-TGN42H8M');
+    </script>
   </head>
   <body>
     <main class="shell">
